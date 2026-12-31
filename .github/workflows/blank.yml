@@ -18,7 +18,7 @@ jobs:
       - name: Stream for 5 hours
         env:
           KEY: ${{ secrets.YT_KEY }}
-          URL: "https://crap-6a5.pages.dev"
+          URL: ${{ secrets.TV_CHANNEL_URL }}
         run: |
           xvfb-run --server-args="-screen 0 1920x1080x24" \
           chromium-browser --no-sandbox --kiosk --window-size=1920,1080 "$URL" &
@@ -40,7 +40,7 @@ jobs:
       - name: Stream for 5 hours
         env:
           KEY: ${{ secrets.YT_KEY }}
-          URL: "https://crap-6a5.pages.dev"
+          URL: ${{ secrets.TV_CHANNEL_URL }}
         run: |
           xvfb-run --server-args="-screen 0 1920x1080x24" \
           chromium-browser --no-sandbox --kiosk --window-size=1920,1080 "$URL" &
@@ -62,7 +62,7 @@ jobs:
       - name: Stream for 5 hours
         env:
           KEY: ${{ secrets.YT_KEY }}
-          URL: "https://crap-6a5.pages.dev"
+          URL: ${{ secrets.TV_CHANNEL_URL }}
         run: |
           xvfb-run --server-args="-screen 0 1920x1080x24" \
           chromium-browser --no-sandbox --kiosk --window-size=1920,1080 "$URL" &
